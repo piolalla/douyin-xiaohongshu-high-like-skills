@@ -1,0 +1,4 @@
+interface:
+  display_name: "Douyin High-Like Post Collector"
+  short_description: "Search, verify, audit, and visualize high-like Douyin posts"
+  default_prompt: "Use $collect-douyin-high-like-posts to independently find and verify high-like Douyin posts for a named celebrity."

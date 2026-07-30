@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xiaohongshu High-Like Post Collector"
+  short_description: "Comprehensively search, verify, and audit high-like Xiaohongshu posts"
+  default_prompt: "Use $collect-xiaohongshu-high-like-posts to comprehensively and independently discover, reconcile, and detail-verify high-like Xiaohongshu posts for any named person."
