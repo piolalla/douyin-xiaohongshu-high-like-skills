@@ -138,8 +138,6 @@ This repository does not contain cookies, passwords, account information, browse
 ```
 
 ## License
-## 许可证
 
 This project is available under the MIT License.
 
-本项目采用 MIT 许可证。
