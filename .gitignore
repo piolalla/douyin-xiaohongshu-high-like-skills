@@ -8,3 +8,4 @@ work/
 *.jpeg
 *.png
 *.html
+!examples/**/*.jpg
